@@ -2,11 +2,7 @@
 
 This section contains C++ programs based on traversal techniques and fundamental array traversal problems.
 
-## Problems
-
-| No. | Problem   | Approach        | Status    |
-| --- | --------- | --------------- | --------- |
-| 01  | Array Sum | Array Traversal | Completed |
+Completed |
 
 ## Concepts Covered
 
