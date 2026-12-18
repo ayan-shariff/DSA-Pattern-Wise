@@ -6,7 +6,7 @@ This repository contains my Data Structures and Algorithms practice, organized p
 
 | No. | Pattern             | Status      |
 | --- | ------------------- | ----------- |
-| 01  | Traversal           | In Progress |
+| 01  | Traversal           | completed   |
 | 02  | Two Pointers        | Not Started |
 | 03  | Sliding Window      | Not Started |
 | 04  | Hashing             | Not Started |
