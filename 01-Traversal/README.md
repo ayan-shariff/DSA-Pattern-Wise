@@ -2,7 +2,7 @@
 
 This section contains C++ programs based on traversal techniques and fundamental array traversal problems.
 
-Completed |
+Status: Completed
 
 ## Concepts Covered
 
