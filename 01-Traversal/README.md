@@ -10,3 +10,6 @@ Status: Completed
 - Iteration using loops
 - Accessing array elements
 - Calculating sum of array elements
+- searching
+- finding maximum minimum
+- overall array concepts
