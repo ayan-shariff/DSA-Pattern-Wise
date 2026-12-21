@@ -7,12 +7,12 @@ This repository contains my Data Structures and Algorithms practice, organized p
 | No. | Pattern             | Status      |
 | --- | ------------------- | ----------- |
 | 01  | Traversal           | completed   |
-| 02  | Two Pointers        | Not Started |
-| 03  | Sliding Window      | Not Started |
-| 04  | Hashing             | Not Started |
-| 05  | Binary Search       | Not Started |
-| 06  | Recursion           | Not Started |
-| 07  | Linked List         | Not Started |
+| 02  | Two Pointers        | completed   |
+| 03  | Sliding Window      | completed   |
+| 04  | Hashing             | completed   |
+| 05  | Binary Search       | completed   |
+| 06  | Recursion           | completed   |
+| 07  | Linked List         | completed   |
 | 08  | Stack & Queue       | Not Started |
 | 09  | Trees               | Not Started |
 | 10  | Graphs              | Not Started |
